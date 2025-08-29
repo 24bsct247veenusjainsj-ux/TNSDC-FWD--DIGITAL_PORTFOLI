@@ -1,0 +1,173 @@
+/* General Styling */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+
+    padding: 0;
+
+    background: #fdf6f0;
+
+    color: #333;
+
+}
+
+/* Header */
+
+header {
+
+    background: #ff7043;
+
+    color: white;
+
+    padding: 15px 20px;
+
+    text-align: center;
+
+}
+
+header h1 {
+
+    margin: 0;
+
+    font-size: 2rem;
+
+}
+
+nav ul {
+
+    list-style: none;
+
+    padding: 0;
+
+    margin: 10px 0 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+}
+
+nav ul li a {
+
+    text-decoration: none;
+
+    color: white;
+
+    font-weight: bold;
+
+}
+
+nav ul li a:hover {
+
+    text-decoration: underline;
+
+}
+
+/* Sections */
+
+section {
+
+    padding: 40px 20px;
+
+    max-width: 900px;
+
+    margin: auto;
+
+}
+
+section h2 {
+
+    color: #e64a19;
+
+    margin-bottom: 10px;
+
+}
+
+/* Recipes */
+
+article {
+
+    background: #fff3e0;
+
+    padding: 15px;
+
+    margin: 10px 0;
+
+    border-radius: 8px;
+
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+
+}
+
+/* Tips */
+
+#tips ul {
+
+    list-style: square inside;
+
+    padding-left: 0;
+
+}
+
+/* Contact Form */
+
+form {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+}
+
+input, textarea, button {
+
+    padding: 10px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+}
+
+button {
+
+    background: #ff7043;
+
+    color: white;
+
+    border: none;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+
+button:hover {
+
+    background: #e64a19;
+
+}
+
+/* Footer */
+
+footer {
+
+    text-align: center;
+
+    background: #333;
+
+    color: white;
+
+    padding: 15px 10px;
+
+    margin-top: 20px;
+
+}
